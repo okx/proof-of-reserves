@@ -21,7 +21,7 @@
         "defaultUnit": "BTC",
         "customHeaders": {},
         "authUser": "por",
-        "authPassword": "por",
+        "authPassword": "",
         "enabled": false
       }
     },
